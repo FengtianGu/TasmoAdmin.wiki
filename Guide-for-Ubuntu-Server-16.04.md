@@ -1,11 +1,6 @@
-download ubuntu-16.04.3-server-amd64.iso
-
-
-
+ubuntu-16.04.3-server-amd64.iso
 
 sudo apt-get install apache2 php libapache2-mod-php php7.0-curl php7.0-zip git vim
-
-
 
 cd /var/www
 
