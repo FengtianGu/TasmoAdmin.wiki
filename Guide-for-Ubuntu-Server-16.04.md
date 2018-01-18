@@ -16,21 +16,21 @@ sudo vim sonweb.conf
 
 press i (insert Mode)
 Enter:
-<VirtualHost *:9999>
-        ServerName sonweb        
-        ServerAdmin webmaster@localhost
-        DocumentRoot /var/www/sonweb/
-        <Directory /var/www/sonweb/>
-                Options Indexes FollowSymLinks MultiViews
-                AllowOverride None
-                Order allow,deny
-                allow from all
-        </Directory>
-        ErrorLog /var/log/apache2/error.log
-        LogLevel warn
-        CustomLog /var/log/apache2/access.log combined
-        ServerSignature On
-</VirtualHost>
+> <VirtualHost *:9999>   
+>         ServerName sonweb   
+>         ServerAdmin webmaster@localhost   
+>         DocumentRoot /var/www/sonweb/   
+>         <Directory /var/www/sonweb/>   
+>                 Options Indexes FollowSymLinks MultiViews   
+>                 AllowOverride None   
+>                 Order allow,deny   
+>                 allow from all   
+>         </Directory>   
+>         ErrorLog /var/log/apache2/error.log   
+>         LogLevel warn   
+>         CustomLog /var/log/apache2/access.log combined   
+>         ServerSignature On   
+> </VirtualHost>   
 
 Hit ESC (quit insert mode)
 
