@@ -6,4 +6,4 @@
 
 
 ***
-[FAQ](https://github.com/reloxx13/SonWEB/wiki/FAQ)
+[**FAQ**](https://github.com/reloxx13/SonWEB/wiki/FAQ)
