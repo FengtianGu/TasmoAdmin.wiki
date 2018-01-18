@@ -34,7 +34,7 @@ Enter:
 
 Hit ESC (quit insert mode)
 
-tip
+tip   
 :wq  (write&quit vim)
 
 cd ../
@@ -43,14 +43,14 @@ sudo vim ports.conf
 
 press insert
 
-enter after Listen 80
-Listen 9999
+enter after Listen 80   
+Listen 9999   
 
 Hit ESC
 
-tip
-:wq
-enter
+tip   
+:wq   
+enter   
 
 
 a2ensite sonweb
