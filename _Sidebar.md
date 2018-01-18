@@ -1,5 +1,5 @@
-Home
+[**Home**](https://github.com/reloxx13/SonWEB/wiki)
 
 ***
-Guides
-* Ubuntu Server 16.04
+**Guides**
+* [Guide for Ubuntu Server 16.04](https://github.com/reloxx13/SonWEB/wiki/Guide-for-Ubuntu-Server-16.04)
