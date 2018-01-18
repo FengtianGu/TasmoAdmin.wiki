@@ -58,13 +58,13 @@ a2ensite sonweb
 sudo service apache2 reload
 
 
-#disable cache for php files
+#disable cache for php files   
 sudo rm /etc/php/7.0/mods-availble/10-opcache.ini
 
 sudo service apache2 restart
 
 
-cd /var/www/sonweb/
-sudo chown www-data:www-data * -R
-sudo chmod 777 tmp
-sudo chmod 777 data
+cd /var/www/sonweb/   
+sudo chown www-data:www-data * -R   
+sudo chmod 777 tmp   
+sudo chmod 777 data   
