@@ -10,7 +10,7 @@ sudo cd sonweb
 
 sudo git clone https://github.com/reloxx13/SonWEB.git .
 
-cd /etc/apache2/sites-availble
+cd /etc/apache2/sites-available
 
 sudo vim sonweb.conf
 
@@ -53,13 +53,13 @@ tip
 enter   
 
 
-a2ensite sonweb
+sudo a2ensite sonweb
 
 sudo service apache2 reload
 
 
 #disable cache for php files   
-sudo rm /etc/php/7.0/mods-availble/10-opcache.ini
+sudo rm /etc/php/7.0/mods-available/10-opcache.ini
 
 sudo service apache2 restart
 
