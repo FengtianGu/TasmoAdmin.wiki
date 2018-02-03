@@ -22,7 +22,7 @@ Enter:
 >         DocumentRoot /var/www/sonweb/   
 >         <Directory /var/www/sonweb/>   
 >                 Options Indexes FollowSymLinks MultiViews   
->                 AllowOverride None   
+>                 AllowOverride All
 >                 Order allow,deny   
 >                 allow from all   
 >         </Directory>   
@@ -54,6 +54,8 @@ enter
 
 
 sudo a2ensite sonweb
+
+sudo a2enmod rewrite
 
 sudo service apache2 reload
 
