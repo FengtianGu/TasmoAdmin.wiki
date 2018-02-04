@@ -1,3 +1,4 @@
+
 ubuntu-16.04.3-server-amd64.iso
 
 sudo apt-get install apache2 php libapache2-mod-php php7.0-curl php7.0-zip git vim
@@ -16,21 +17,22 @@ sudo vim sonweb.conf
 
 press i (insert Mode)
 Enter:
-> <VirtualHost *:9999>   
->         ServerName sonweb   
->         ServerAdmin webmaster@localhost   
->         DocumentRoot /var/www/sonweb/   
->         <Directory /var/www/sonweb/>   
->                 Options Indexes FollowSymLinks MultiViews   
->                 AllowOverride All
->                 Order allow,deny   
->                 allow from all   
->         </Directory>   
->         ErrorLog /var/log/apache2/error.log   
->         LogLevel warn   
->         CustomLog /var/log/apache2/access.log combined   
->         ServerSignature On   
-> </VirtualHost>   
+
+    > <VirtualHost *:9999>   
+    >         ServerName sonweb   
+    >         ServerAdmin webmaster@localhost   
+    >         DocumentRoot /var/www/sonweb/   
+    >         <Directory /var/www/sonweb/>   
+    >                 Options Indexes FollowSymLinks MultiViews   
+    >                 AllowOverride All
+    >                 Order allow,deny   
+    >                 allow from all   
+    >         </Directory>   
+    >         ErrorLog /var/log/apache2/error.log   
+    >         LogLevel warn   
+    >         CustomLog /var/log/apache2/access.log combined   
+    >         ServerSignature On   
+    > </VirtualHost>   
 
 Hit ESC (quit insert mode)
 
