@@ -87,9 +87,10 @@ tip
 enter   
 
 ### Enable site and mod
-`sudo a2ensite sonweb`
-
-`sudo a2enmod rewrite`
+```
+sudo a2ensite sonweb
+sudo a2enmod rewrite
+```
 
 ### Start Apache
 `sudo service apache2 restart`
