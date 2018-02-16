@@ -1,74 +1,85 @@
 
-ubuntu-16.04.3-server-amd64.iso
+### Ubuntu Linux
+ubuntu-16.04.3-server-amd64.iso (https://www.ubuntu.com/download)
 
-sudo apt-get install apache2 php libapache2-mod-php php7.0-curl php7.0-zip git vim
+### Install required packages
+`sudo apt-get update && apt-get install apache2 php libapache2-mod-php php7.0-curl php7.0-zip git vim`
 
-cd /var/www
+### Clone SonWeb from github
+`sudo git clone https://github.com/reloxx13/SonWEB.git /var/www/sonweb`
 
-sudo mkdir sonweb
+### Change owner of /var/www/sonweb
+`sudo chown -R www-data:www-data /var/www/sonweb`
 
-sudo cd sonweb
+### Set full read/write access on /var/www/sonweb/tmp and /var/www/sonweb/data
+`sudo chmod 777 /var/www/sonweb/tmp && chmod 777 /var/www/sonweb/data`
 
-sudo git clone https://github.com/reloxx13/SonWEB.git .
+### Disable cache for php files
+`sudo rm /etc/php/7.0/mods-available/opcache.ini`
 
-cd /etc/apache2/sites-available
-
-sudo vim sonweb.conf
+### Create sonweb.conf
+`sudo vim /etc/apache2/sites-available/sonweb.conf`
 
 press i (insert Mode)
+
 Enter:
 
-    <VirtualHost *:9999>   
-            ServerName sonweb   
-            ServerAdmin webmaster@localhost   
-            DocumentRoot /var/www/sonweb/   
-            <Directory /var/www/sonweb/>   
-                    Options Indexes FollowSymLinks MultiViews   
-                    AllowOverride All
-                    Order allow,deny   
-                    allow from all   
-            </Directory>   
-            ErrorLog /var/log/apache2/error.log   
-            LogLevel warn   
-            CustomLog /var/log/apache2/access.log combined   
-            ServerSignature On   
-    </VirtualHost>   
+```
+<VirtualHost *:9999>
+   ServerName sonweb
+   ServerAdmin webmaster@localhost
+   DocumentRoot /var/www/sonweb
+   <Directory /var/www/sonweb>
+           AllowOverride All
+           Order allow,deny
+           allow from all
+   </Directory>
+   ErrorLog /var/log/apache2/error.log
+   LogLevel warn
+   CustomLog /var/log/apache2/access.log combined
+   ServerSignature On
+</VirtualHost>
+```
 
 Hit ESC (quit insert mode)
 
 tip   
 :wq  (write&quit vim)
 
-cd ../
+### Edit ports.conf
+`sudo vim /etc/apache2/ports.conf`
 
-sudo vim ports.conf
+press i (insert Mode)
 
-press insert
+Enter:
 
-enter after Listen 80   
-Listen 9999   
+```
+# If you just change the port or add more ports here, you will likely also
+# have to change the VirtualHost statement in
+# /etc/apache2/sites-enabled/000-default.conf
 
+Listen 80
+Listen 9999
+
+<IfModule ssl_module>
+        Listen 443
+</IfModule>
+
+<IfModule mod_gnutls.c>
+        Listen 443
+</IfModule>
+
+# vim: syntax=apache ts=4 sw=4 sts=4 sr noet
+```
 Hit ESC
 
 tip   
 :wq   
 enter   
 
+### Enable site and mod
+`sudo a2ensite sonweb`
+`sudo a2enmod rewrite`
 
-sudo a2ensite sonweb
-
-sudo a2enmod rewrite
-
-sudo service apache2 reload
-
-
-#disable cache for php files   
-sudo rm /etc/php/7.0/mods-available/10-opcache.ini
-
-sudo service apache2 restart
-
-
-cd /var/www/sonweb/   
-sudo chown www-data:www-data * -R   
-sudo chmod 777 tmp   
-sudo chmod 777 data   
+### Start Apache
+`sudo service apache2 restart`
