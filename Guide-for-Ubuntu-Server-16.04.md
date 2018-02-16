@@ -5,7 +5,14 @@ ubuntu-16.04.3-server-amd64.iso (https://www.ubuntu.com/download)
 ### Install required packages
 ```
 sudo apt-get update && \
-sudo apt-get install apache2 php libapache2-mod-php php7.0-curl php7.0-zip git vim
+sudo apt-get install \
+  apache2 \
+  php \
+  libapache2-mod-php \
+  php7.0-curl \
+  php7.0-zip \
+  git \
+  vim
 ```
 ### Clone SonWeb from github
 `sudo git clone https://github.com/reloxx13/SonWEB.git /var/www/sonweb`
