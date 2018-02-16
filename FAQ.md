@@ -1,4 +1,3 @@
-# FAQ
 
 I forgot my login data, how to reset the password?
 > Your login username and encrypted password is save in the data/MyConfig.php.
