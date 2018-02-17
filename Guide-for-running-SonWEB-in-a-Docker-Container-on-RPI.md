@@ -14,8 +14,10 @@ docker run -it -v <directory_host>:<directory_container> -p <host_port:container
 
 Example:
 ```
-docker run -it -v /host/data:/data -p 9999:80 -e APACHE_SERVER_NAME=mysonweb.mydomain --name sonweb raymondmm/rpi-sonweb-alpine
+docker run -it -v /host/data:/data -p 80:80 -e APACHE_SERVER_NAME=mysonweb.mydomain --name sonweb raymondmm/rpi-sonweb-alpine
 ```
+
+In the above example the url is http://<your_host_ip> which opens SonWEB.
 
 Description:
 ```
@@ -44,6 +46,8 @@ Example:
 ```
 docker run -it -v /host/data:/data -p 9999:9999 --name sonweb raymondmm/rpi-sonweb-ubuntu
 ```
+
+In the above example the url is http://<your_host_ip>:9999 which opens SonWEB.
 
 Description:
 ```
