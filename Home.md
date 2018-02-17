@@ -22,6 +22,13 @@ I provide a ready2use ZIP on the releases page with XAMPP
   * recommend php7 (works with php5, too)
   * php-curl php-zip Modules installed
 
+### Docker on Raspberry PI
+There are 2 docker SonWEB images available for Raspberry PI.
+
+* rpi-sonoff-alpine - An Alpine (3.7) based image with Apache2 and Php7 installed.
+
+* rpi-sonoff-ubuntu - An Ubuntu (16.04) based image with Apache2 and Php7 installed.
+
 ## Installation
 ### Windows
 1. Download the XAMPP Zip package from the releases page
@@ -34,5 +41,10 @@ I provide a ready2use ZIP on the releases page with XAMPP
 Now you can type in your browser http://YOURLOCALIP and SonWEB shows up.
 
 ### Unix
-For unix its a bit harder. You need to instal a web server with php-zip and php-curl modules installed.
+For unix its a bit harder. You need to install a web server with php-zip and php-curl modules installed.
 I suggest to look in the [Guide for Ubuntu Server 16.04](https://github.com/reloxx13/SonWEB/wiki/Guide-for-Ubuntu-Server-16.04) and try to adjust it to your server OS.
+
+### Docker on Raspberry PI
+You can either use rpi-sonweb-alpine or rpi-sonweb-ubuntu, which you prefer the most. The main difference is that rpi-sonweb-alpine (70MB extracted) is about 4 times smaller than rpi-sonweb-ubuntu (271MB extracted), which is recommended for running on a Raspberry.
+
+Check out [Guide for running on Docker]() for install instructions. 
