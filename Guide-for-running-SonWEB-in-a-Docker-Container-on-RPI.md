@@ -30,9 +30,17 @@ docker run                  - run this container... and build locally if necessa
       raymondmm/rpi-sonweb-alpine  - the image to base it on
 ```
 
+### Note
+When SonWEB runs for the first time, always run SelfUpdate, even when there is no new version available. This is to update the latest version on GitHub and to store the current git sha to your MyConfig.php. 
+
+
 Dockerhub: [rpi-sonweb-alpine on docker hub](https://hub.docker.com/r/raymondmm/rpi-sonweb-alpine/)
 
 Github: [rpi-sonweb-alpine on git hub](https://github.com/RaymondMouthaan/rpi-sonweb-alpine)
+
+
+***
+
 
 ## Running rpi-sonweb-ubuntu
 It's highly recommended to use the volume option to persist/store your Sonweb config outside the container.
@@ -58,6 +66,9 @@ docker run                  - run this container... and build locally if necessa
       --name sonweb         - give this container a friendly local name.
       raymondmm/rpi-sonweb-ubuntu  - the image to base it on
 ```
+
+### Note
+When SonWEB runs for the first time, always run SelfUpdate, even when there is no new version available. This is to update the latest version on GitHub and to store the current git sha to your MyConfig.php. 
 
 Dockerhub: [rpi-sonweb-ubuntu on docker hub](https://hub.docker.com/r/raymondmm/rpi-sonweb-ubuntu/)
 
