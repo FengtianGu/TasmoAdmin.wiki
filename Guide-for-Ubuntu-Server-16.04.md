@@ -24,7 +24,7 @@ sudo apt-get install \
 `sudo chmod 777 /var/www/sonweb/tmp && chmod 777 /var/www/sonweb/data`
 
 ### Disable cache for php files
-`sudo rm /etc/php/7.0/mods-available/opcache.ini`
+`sudo rm /etc/php/7.0/apache2/conf.d/opcache.ini`
 
 ### Create sonweb.conf
 `sudo vim /etc/apache2/sites-available/sonweb.conf`
