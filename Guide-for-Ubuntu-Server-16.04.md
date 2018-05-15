@@ -21,7 +21,7 @@ sudo apt-get install \
 `sudo chown -R www-data:www-data /var/www/sonweb`
 
 ### Set full read/write access on /var/www/sonweb/tmp and /var/www/sonweb/data
-`sudo chmod 777 /var/www/sonweb/tmp && chmod 777 /var/www/sonweb/data`
+`sudo chmod 777 /var/www/sonweb/tmp && sudo chmod 777 /var/www/sonweb/data`
 
 ### Disable cache for php files
 `sudo rm /etc/php/7.0/apache2/conf.d/opcache.ini`
