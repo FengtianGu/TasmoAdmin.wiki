@@ -1,5 +1,3 @@
-Welcome to the TasmoAdmin wiki!
-======================================
 A Docker image for TasmoAdmin. [TasmoAdmin](https://github.com/reloxx13/TasmoAdmin) is an administrative Website for Devices flashed with [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota).
 
 This image is based on Alpine with Apache2 and PHP7 installed.
