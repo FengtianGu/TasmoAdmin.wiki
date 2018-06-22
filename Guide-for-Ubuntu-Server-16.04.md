@@ -32,13 +32,14 @@ vim
 press i (insert Mode)
 
 Enter:
+(yes, it must be tasmoadmin/tasmoadmin if you cloned it from github. if you wnat to be sure, check if the index.php is in tasmoadmin or tasmoadmin/tasmoadmin directory)
 
 ```
 <VirtualHost *:9999>
 	ServerName tasmoadmin
 	ServerAdmin webmaster@localhost
-	DocumentRoot /var/www/tasmoadmin
-	<Directory /var/www/tasmoadmin>
+	DocumentRoot /var/www/tasmoadmin/tasmoadmin
+	<Directory /var/www/tasmoadmin/tasmoadmin>
 	AllowOverride All
 	Order allow,deny
 	allow from all
