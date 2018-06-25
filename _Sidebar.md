@@ -9,4 +9,4 @@
 * [**nginx Config**](/reloxx13/TasmoAdmin/wiki/nginx-Config)
 
 ***
-[**FAQ**](/reloxx13/SonWEB/wiki/FAQ)
+[**FAQ**](/reloxx13/TasmoAdmin/wiki/FAQ)
