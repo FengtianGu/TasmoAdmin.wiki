@@ -20,7 +20,10 @@ Example:
 ```
 docker run -it -v /host/data:/data -p 80:80 --name tasmoadmin raymondmm/tasmoadmin
 ```
-
+Example with autostart and automatically restart 
+```
+sudo docker run -d --restart unless-stopped -v /home/hass/.homeassistant/docker:/data -p 8124:80 --name tasmoadmin raymondmm/tasmoadmin
+```
 In the above example the url is http://<your_host_ip> which opens TasmoAdmin.
 
 Description:
