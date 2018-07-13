@@ -5,7 +5,7 @@ This image is based on Linux Alpine with Nginx and PHP7 installed.
 ## Quickstart 
 
 Portainer is OPTIONAL, if you dont want it, ignore the portainer lines.
-
+Tested on: Rasbian(2018-06-27 stretch), Openhasbian(openhabianpi-raspbian-201804031720),
 ```
 #install docker
 
