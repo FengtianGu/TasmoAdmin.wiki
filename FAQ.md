@@ -28,5 +28,5 @@ You can delete multi types at once if you seperate them with a underscore `_`
 E.g. to clean all:
 http://192.168.178.xx/?clean=i18n_sessions_firmwares_config_devices
 
-This will free up some space from old session (since sessions lifetime are 1 year) or delete corrupted config.
+This will free up some space from old sessions (since sessions lifetimes are 1 year) or delete corrupted config.
 But you need to be logged in to clean.
