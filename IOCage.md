@@ -4,7 +4,7 @@ This feature was added by @tprelog
 
 This should help create an iocage based jail for TasmoAdmin using nginx and php72 (Tested on FreeNAS-11.2-BETA3)
 
-These steps were tested on FreeNAS and assume you have already [activated iocage and fetched the 11.1-RELEASE](https://iocage.readthedocs.io/en/latest/basic-use.html#activate-iocage.)
+These steps were tested on FreeNAS and assume you have already [activated iocage and fetched the 11.2-RELEASE](https://iocage.readthedocs.io/en/latest/basic-use.html#activate-iocage.)
 
 More information about iocage on FreeNAS can be found in the [FreeNAS guide](https://doc.freenas.org/11.2/jails.html#using-iocage)
 
