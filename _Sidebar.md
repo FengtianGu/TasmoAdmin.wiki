@@ -6,7 +6,8 @@
 * [Guide for TasmoAdmin on Docker](/reloxx13/TasmoAdmin/wiki/Guide-for-TasmoAdmin-on-Docker)
 * [Guide for TasmoAdmin on FreeNAS 11.2](/reloxx13/TasmoAdmin/wiki/IOCage)
 ***
-* [**nginx Config**](/reloxx13/TasmoAdmin/wiki/nginx-Config)
+* [**Custom nginx Config**](/reloxx13/TasmoAdmin/wiki/nginx-Config)
+* [**Use SSL (Docker)**](/reloxx13/TasmoAdmin/wiki/docker-ssl)
 
 ***
 [**FAQ**](/reloxx13/TasmoAdmin/wiki/FAQ)
