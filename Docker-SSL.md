@@ -1,3 +1,5 @@
+Added in 1.6.0   
+   
 To use TasmoAdmin with SSL (Docker):
 
 ```
