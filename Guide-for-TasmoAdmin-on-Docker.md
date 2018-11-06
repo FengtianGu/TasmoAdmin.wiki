@@ -22,6 +22,9 @@ sudo docker run -d -p 9000:9000 -v /var/run/docker.sock:/var/run/docker.sock -v 
 #install tasmoadmin
 sudo docker run -d -p 5555:80 -v /home/openhabian/Docker/TasmoAdmin/data:/data --name=TasmoAdmin --restart=always raymondmm/tasmoadmin
 
+#install tasmoadmin BETA if you want
+sudo docker run -d -p 5556:80 -v /home/openhabian/Docker/TasmoAdmin/data:/data --name=TasmoAdmin-BETA --restart=always raymondmm/tasmoadmin:beta
+
 #check if containers r running
 sudo docker ps
 ```
