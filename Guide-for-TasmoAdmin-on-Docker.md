@@ -12,18 +12,18 @@ Tested on: Rasbian(2018-06-27 stretch), Openhasbian(openhabianpi-raspbian-201804
 curl -sSL https://get.docker.com | sh
 
 #create dirs for Docker Volumes(data)
-mkdir /home/openhabian/Docker/Portainer/data -p
-mkdir /home/openhabian/Docker/TasmoAdmin/data -p
+mkdir /home/pi/Docker/Portainer/data -p
+mkdir /home/pi/Docker/TasmoAdmin/data -p
 
 
 #install Portainer
-sudo docker run -d -p 9000:9000 -v /var/run/docker.sock:/var/run/docker.sock -v /home/openhabian/Docker/Portainer/data:/data --name=Portainer --restart=always portainer/portainer
+sudo docker run -d -p 9000:9000 -v /var/run/docker.sock:/var/run/docker.sock -v /home/pi/Docker/Portainer/data:/data --name=Portainer --restart=always portainer/portainer
 
 #install tasmoadmin
-sudo docker run -d -p 5555:80 -v /home/openhabian/Docker/TasmoAdmin/data:/data --name=TasmoAdmin --restart=always raymondmm/tasmoadmin
+sudo docker run -d -p 5555:80 -v /home/pi/Docker/TasmoAdmin/data:/data --name=TasmoAdmin --restart=always raymondmm/tasmoadmin
 
 #install tasmoadmin BETA if you want
-sudo docker run -d -p 5556:80 -v /home/openhabian/Docker/TasmoAdmin/data:/data --name=TasmoAdmin-BETA --restart=always raymondmm/tasmoadmin:beta
+sudo docker run -d -p 5556:80 -v /home/pi/Docker/TasmoAdmin/data:/data --name=TasmoAdmin-BETA --restart=always raymondmm/tasmoadmin:beta
 
 #check if containers r running
 sudo docker ps
